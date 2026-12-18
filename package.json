@@ -1,0 +1,39 @@
+{
+  "name": "@bitpont/fill-check",
+  "version": "0.1.0",
+  "description": "Compare a reported fill with the recipient's net ERC-20 transfers in a supplied receipt",
+  "type": "module",
+  "types": "./index.d.mts",
+  "exports": {
+    ".": {
+      "types": "./index.d.mts",
+      "import": "./index.mjs"
+    }
+  },
+  "files": [
+    "test/",
+    "index.mjs",
+    "index.d.mts",
+    "cli.mjs",
+    "examples",
+    "Bitpont-Fill-Check.html",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "demo"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "example": "node cli.mjs examples/base.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bitpont/fill-check.git"
+  },
+  "license": "MIT"
+}
