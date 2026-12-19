@@ -5,19 +5,21 @@ transaction receipt with the amount returned by a trading application.
 The checker reads local JSON, needs no wallet or RPC key and makes no network
 requests.
 
+## Use with Bitpont
+
+[Verify a Bitpont swap receipt](https://www.bitpont.com/help/ai-agents/verified-swap-receipts/) · [Review a new swap ↗](https://www.bitpont.com/swap/?utm_source=github&utm_medium=readme&utm_campaign=fill-check) · [Partner integrations](https://www.bitpont.com/business/?utm_source=github&utm_medium=readme&utm_campaign=fill-check&utm_content=partner)
+
+Compare the expected and minimum output before signing. Keep the receipt and use the exact token contract when checking the transfer.
+
+The local analysis is free. [Route and network fees](https://www.bitpont.com/fees/) can apply when you transact. The links include this project’s campaign name and carry no receipt or wallet data.
+
+## Offline demo
+
 **[Download the browser checker](https://github.com/bitpont/fill-check/releases/download/v0.1.0/Bitpont-Fill-Check.html)** and open the
 saved file locally. Or run the same comparison with Node.js 24+ and no
 dependencies.
 
 [![Bitpont Fill Check showing a Base transfer 285 raw units above the reported fill](demo/preview.png)](https://github.com/bitpont/fill-check/releases/download/v0.1.0/Bitpont-Fill-Check.html)
-
-## Use with Bitpont
-
-[Review a new swap ↗](https://www.bitpont.com/swap/?utm_source=github&utm_medium=readme&utm_campaign=fill-check) · [Partner integrations](https://www.bitpont.com/business/?utm_source=github&utm_medium=readme&utm_campaign=fill-check&utm_content=partner)
-
-Compare the expected and minimum output before signing. Keep the receipt and use the exact token contract when checking the transfer.
-
-The local analysis is free. [Route and network fees](https://www.bitpont.com/fees/) can apply when you transact. The links include this project’s campaign name and carry no receipt or wallet data.
 
 ## Reproduce two public examples
 
