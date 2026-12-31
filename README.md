@@ -2,7 +2,7 @@
 
 [Open Portfolio Activity on Bitpont.com](https://www.bitpont.com/portfolio/activity/#portfolioSwapReceipt) · [Read the verification guide](https://www.bitpont.com/help/ai-agents/verified-swap-receipts/) · [Review route fees](https://www.bitpont.com/fees/)
 
-Use the original Bitpont workspace. In **Trade receipt**, enter the original execution ID and choose **Check receipt**. The hosted swap check covers Jupiter and fee-bearing KyberSwap executions. A generic ERC-20 transfer log cannot identify the Bitpont order or prove fee collection.
+If the receipt form is hidden, go to **Financial tasks & trade receipts** in Portfolio Activity. Enter the original private workspace key and choose **Open workspace**. Keep the key private. In **Trade receipt**, enter the original execution ID and choose **Check receipt**. The hosted swap check covers Jupiter and fee-bearing KyberSwap executions. A generic ERC-20 transfer log cannot identify the Bitpont order or prove fee collection.
 
 ## Check with hosted MCP
 
